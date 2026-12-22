@@ -1,0 +1,12 @@
+# Python 3.12，版本与本次运行环境一致
+numpy==2.5.5
+pandas==3.1.2
+pillow==13.0.0
+matplotlib==3.11.2
+scikit-image==0.26.0
+scipy==1.18.1
+streamlit==1.68.0
+
+# 本机使用 torch 2.11.0+cu128；如果要用 GPU，按 README 从
+# PyTorch cu128 索引安装 torch==2.11.0。
+torch==2.11.0

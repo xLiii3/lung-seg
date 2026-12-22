@@ -1,0 +1,19 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+
+# 数据：原图和 mask 太大，仓库里只留 splits.csv
+data/*
+!data/splits.csv
+
+# IDE 配置
+.idea/
+
+# 本地生成的复盘文档
+胸片肺野分割项目复盘.docx
+
+# 渲染/转换用的临时目录
+.dsh-office-*/
